@@ -1,0 +1,21 @@
+{
+  "name": "carratu-growth-skills",
+  "owner": {
+    "name": "Ubirajara Carratu",
+    "url": "https://github.com/biracarratu"
+  },
+  "metadata": {
+    "description": "Skills de Claude para trabalhos de Growth Marketing e Vendas (B2B e B2C), por Carratu.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "finish",
+      "description": "Gera o manual de uso em PowerPoint, com prints reais, e o e-mail de finalização de uma ferramenta construída com Claude.",
+      "source": "./",
+      "strict": false,
+      "category": "growth",
+      "skills": ["./skills/finish"]
+    }
+  ]
+}
